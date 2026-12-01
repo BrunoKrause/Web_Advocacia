@@ -5,17 +5,31 @@
 
 :root{
     --cor-principal: #000000;
-    --cor-secundario: #008080;
     --cor-fundo: #708090;
-    --cor-detalhes: #B8860B;
+    --cor-fundo2: #2a2a2a;
+    --cor-fundo-section: #171717;
+    --cor-detalhes: #51432c;
     --cor-texto: #C0C0C0;
-    --cor-titulo: ;
+    --cor-titulo: #d4af37;
+    --cor-subtitulo: #D4AF64;
+
+    --borda-pequena: solid var(--cor-detalhes) 1px;
+    --borda-media: solid var(--cor-detalhes) 2px;
+    --borda-grande: solid var(--cor-detalhes) 4px;
+    --borda-detalhe: solid var(--cor-detalhes) 2px;
 
     --espacamento-pequeno: 8px;
     --espacamento-medio: 16px;
     --espacamento-grande: 32px;
+    --espacamento-itens: 30px 15px;
+    --espacamento-linha: 2.0;
 
     --borda-arredondada: 8px;
+
+    --font-titulo: 80px;
+    --font-subtitulo: 30px;
+    --font-texto: 20px;
+    --font-depoimento: 15px
 }
 
 body{

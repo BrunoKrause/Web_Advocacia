@@ -6,11 +6,11 @@
 #form-contato h2 {
     font-size: 32px;
     margin-bottom: 20px;
-    color: #d4af67;
+    color: var(--cor-titulo);
 }
 
 .contato-info > p {
-    color: #ccc;
+    color: var(--cor-texto);
     line-height: 1.7;
     margin-bottom: 35px;
 }
@@ -22,8 +22,8 @@
     flex-direction: column;
     gap: 12px;
     padding: 35px;
-    background-color: #222;
-    border: 1px solid #51432c;
+    background-color: var(--cor-fundo2);
+    border: 1px solid var(--cor-detalhes);
     border-radius: 10px;
 }
 
@@ -33,7 +33,7 @@
 }
 
 #form-contato label {
-    color: #eee;
+    color: var(--cor-titulo);
     font-weight: bold;
 }
 
@@ -42,10 +42,10 @@
 #form-contato textarea {
     width: 100%;
     padding: 13px;
-    background-color: #303030;
-    border: 1px solid #555;
+    background-color: var(--cor-fundo2);
+    border: var(--borda-detalhe);
     border-radius: 5px;
-    color: white;
+    color: var(--cor-texto);
     font-size: 15px;
     outline: none;
 }
@@ -53,7 +53,7 @@
 #form-contato input:focus,
 #form-contato select:focus,
 #form-contato textarea:focus {
-    border-color: #d4af67;
+    border-color: var(--cor-titulo);
 }
 
 #form-contato textarea {
@@ -63,8 +63,8 @@
 #form-contato button {
     padding: 15px;
     margin-top: 10px;
-    background-color: #b89552;
-    color: #171717;
+    background-color: var(--cor-titulo);
+    color: var(--cor-principal);
     border: none;
     border-radius: 5px;
     font-size: 16px;
@@ -74,7 +74,7 @@
 }
 
 #form-contato button:hover {
-    background-color: #d4af67;
+    background-color: var(--cor-titulo);
 }
 
 .informacoes {
@@ -95,17 +95,17 @@
     justify-content: center;
     width: 45px;
     height: 45px;
-    background-color: #2a2a2a;
-    color: #d4af67;
+    background-color: var(--cor-fundo2);
+    color: var(--cor-titulo);
     border-radius: 50%;
     font-size: 22px;
 }
 
 .informacao h3 {
-    color: #d4af67;
+    color: var(--cor-titulo);
     margin-bottom: 5px;
 }
 
 .informacao p {
-    color: #ccc;
+    color: var(--cor-texto);
 }

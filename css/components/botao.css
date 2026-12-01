@@ -1,3 +1,12 @@
 .botao__contato{
-    padding: 10px;
+    background-color: var(--cor-fundo2);
+    border: var(--borda-media);
+    border-radius: var(--borda-arredondada);
+    padding: var(--espacamento-pequeno);
+    color: var(--cor-titulo);
+    transition: 0.1 ease;
+}
+
+.botao__contato:hover {
+    transform: scale(1.1);
 }

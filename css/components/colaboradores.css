@@ -1,12 +1,28 @@
 .colaborador{
-    background-color: aqua;
+    background-color: var(--cor-fundo2);
     max-width: 20%;
     width: calc((100% - 30px) / 3);
-    
+    background-color: var(--cor-fundo2);
+    border: var(--borda-media);
+    border-radius: var(--borda-arredondada);
+    box-sizing: border-box;
 }
 
 .colaborador__foto{
     width: 100%;
     min-height: 500px;
     object-fit: cover;
+    border-radius: var(--borda-arredondada);
+}
+
+.colaborador__cargo{
+    color: var(--cor-titulo);
+    padding-inline: var(--espacamento-pequeno);
+    text-align: center;
+}
+
+.colaborador__nome{
+    color: var(--cor-subtitulo);
+    padding: var(--espacamento-pequeno);
+    text-align: center;
 }

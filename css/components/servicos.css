@@ -1,18 +1,30 @@
-.servico{
+.servico {
     display: flex;
     flex-direction: column;
-    align-items: center;
     gap: 20px;
     text-align: justify;
-    width: calc((100% - 20px) / 3);
+    width: calc((90% - 30px) / 3);
+    background-color: var(--cor-fundo2);
+    border: var(--borda-media);
+    border-radius: var(--borda-arredondada);
+    padding: var(--espacamento-pequeno);
     box-sizing: border-box;
-    max-width: 25%;
 }
 
-.servico__descricao{
-    font-size: 18px;
+.servico__descricao {
+    font-size: var(--font-texto);
+    text-align: justify;
+    color: var(--cor-texto);
+    line-height: var(--espacamento-linha);
 }
 
-.servico__titulo{
+.servico__titulo {
+    align-items: center;
+    display: flex;
+    font-size: var(--font-subtitulo);
+    justify-content: center;
+    min-height: 2.5em;
     text-align: center;
+    width: 100%;
+    color: var(--cor-subtitulo)
 }

@@ -1,17 +1,21 @@
 .menu{
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: var(--espacamento-pequeno);
 }
 
 .menu__itens{
     text-decoration: none;
-    color: white;
-    border: solid red 2px;
+    color: var(--cor-titulo);
+    border: var(--borda-detalhe);
     padding: 5px;
-    border-radius: 5px;
-    background-color: red;
+    border-radius: var(--borda-arredondada);
+    background-color: var(--cor-fundo2);
     transition: 0.5s ease;
-    font-size: 25px;
+    font-size: var(--font-texto);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.menu__itens:hover {
+    transform: scale(1.15);
 }

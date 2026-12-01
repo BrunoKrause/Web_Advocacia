@@ -4,13 +4,33 @@
     align-items: center;
     gap: 10px;
     max-width: 30%;
+    background-color: var(--cor-fundo2);
+    padding: var(--espacamento-pequeno);
+    border: var(--borda-media);
+    border-radius: var(--borda-arredondada);
+    box-sizing: border-box;
 }
 
 .area__descricao{
+    font-size: var(--font-texto);
     text-align: justify;
-    line-height: 2.0;
+    color: var(--cor-texto);
+    font-size: var(--font-texto);
+    line-height: var(--espacamento-linha);
 }
 
 .area__logo{
     height: 80px;
+    filter: brightness(0) saturate(100%) invert(73%) sepia(29%) saturate(551%) hue-rotate(5deg) brightness(88%) contrast(87%);
+}
+
+.area__titulo{
+    align-items: center;
+    display: flex;
+    font-size: var(--font-subtitulo);
+    justify-content: center;
+    min-height: 2.5em;
+    text-align: center;
+    width: 100%;
+    color: var(--cor-subtitulo)
 }

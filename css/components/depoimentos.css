@@ -1,10 +1,23 @@
+.cliente__nome{
+    color: var(--cor-titulo);
+    padding-top: var(--espacamento-pequeno);
+}
+
+.cliente__servico{
+    color: var(--cor-subtitulo);
+    padding-bottom: var(--espacamento-pequeno);
+}
+
 .depoimento{
     display: flex;
     flex-direction: column;
     align-items: center;
     width: calc((100% - 20px) / 2);
     max-width: 40%;
-    background-color: chocolate;
+    background-color: var(--cor-fundo2);
+    border: var(--borda-media);
+    border-radius: var(--borda-arredondada);
+    box-sizing: border-box;
 }
 
 .depoimento__topo{
@@ -12,11 +25,17 @@
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    width: 100%;
+    width: 98%;
 }
 
 .depoimento__comentario{
-    width: 100%;
+    border-top: 1px solid var(--cor-principal);
+    font-size: var(--font-depoimento);
     text-align: justify;
-    border-top: 1px solid thistle;
+    color: var(--cor-texto);
+    padding: var(--espacamento-pequeno);
+}
+
+.depoimento__nota{
+    height: 20px;
 }
